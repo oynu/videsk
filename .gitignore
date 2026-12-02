@@ -1,0 +1,21 @@
+# Build outputs & generated test media
+build/
+out/
+cmake-build-*/
+*.exe
+*.dll
+*.lib
+*.a
+*.obj
+*.o
+*.res
+*.pdb
+*.tmp
+*.log
+
+# IDE / Editor
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo

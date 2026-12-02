@@ -1,0 +1,4 @@
+#include "resource.h"
+
+IDI_VIDESK_ICON ICON "videsk.ico"
+1 24 "app.manifest"
